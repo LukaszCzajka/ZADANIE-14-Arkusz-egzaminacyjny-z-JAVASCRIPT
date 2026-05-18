@@ -1,0 +1,9 @@
+SELECT marka, rocznik FROM samochody where kolor = "niebieski";
+
+select marka, COUNT(marka) from samochody where marka = "Toyota" or marka = "Opel" and stan = "bardzo dobry" GROUP by marka;
+
+update samochody set stan = "dobry" where rocznik > 2004;
+
+CREATE USER 'jan'@'localhost' IDENTIFIED BY 'janKowalski1@';
+
+GRANT SELECT,INSERT,UPDATE ON samochody.* TO 'jan'@'localhost' IDENTIFIED BY 'janKowalski1@';
